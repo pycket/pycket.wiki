@@ -1,17 +1,33 @@
 Ok there's not much here right now, but here are some random dev notes that might help:
 
-# Random notes
+What's in this page:
 
-    .interpret should only be called from interpret_one
+* [RPython notes](#rpython-notes)
+* [JIT notes](#jit-notes)
+* [Playing with Racket data internally](#play-with-racket-data)
+* [Random notes](#random-notes)
 
+# [RPython notes](#rpython-notes)
 
-# JIT notes
+* Add `_immutable_fields_` in the classes. For lists, use `[*]`, e.g.
+
+     >  \_immutable_fields_ = ["name", "importss[*]", "exports", "all_forms"] 
+
+* Use static lists, avoid resizing (i.e. don't use `append`). e.g.
+
+    > ls = [None] * N
+
+* In `try/except` blocks, try to catch specific exceptions, rather than just using `except`, like:
+
+    > except KeyError:
+
+# [JIT notes](#jit-notes)
 
 Get the trace log from the jit:
 
     PYPYLOG=jit-log-opt:logfile ./pycket-c a.rkt
 
-# Playing with Racket data internally
+# [Playing with Racket data internally](#play-with-racket-data)
 
 ## Structs
 
@@ -39,3 +55,7 @@ Careful about the field argument, it is also related to the parents offset, so i
 Internally get a value from a parameter : 
 
     port = current_error_param.get(cont)
+
+# [Random notes](#random-notes)
+
+    .interpret should only be called from interpret_one
