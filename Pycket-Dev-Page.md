@@ -4,7 +4,7 @@ What's in this page:
 
 * [RPython notes](#rpython-notes)
 * [JIT notes](#jit-notes)
-* [Playing with Racket data internally](#play-with-racket-data)
+* [Playing with Racket data internally](#racket-data)
 * [Random notes](#random-notes)
 
 # [RPython notes](#rpython-notes)
@@ -27,7 +27,7 @@ Get the trace log from the jit:
 
     PYPYLOG=jit-log-opt:logfile ./pycket-c a.rkt
 
-# [Playing with Racket data internally](#play-with-racket-data)
+# [Playing with Racket data internally](#racket-data)
 
 ## Structs
 
