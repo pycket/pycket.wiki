@@ -25,7 +25,7 @@ What's in this page:
 
 Get the trace log from the jit:
 
-    PYPYLOG=jit-log-opt:logfile ./pycket-c a.rkt
+    PYPYLOG=jit-log-opt,jit-backend:logfile ./pycket-c a.rkt
 
 # [Playing with Racket data internally](#racket-data)
 
