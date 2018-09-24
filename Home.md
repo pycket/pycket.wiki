@@ -1,6 +1,6 @@
 ## Welcome to the Pycket wiki!
-* The active development is currently on the `linklet` branch, check out the [Readme](https://github.com/pycket/pycket/blob/linklet/README.md) file there to get Pycket running.
+* The active development is on the `master` branch, check out the [Readme](https://github.com/pycket/pycket/blob/master/README.md) file to get Pycket running.
 * Also you want to get the latest [Racket](https://github.com/racket/racket) of course.
-* The [irc #pycket](irc://freenode/pycket) is the best place to get help.
+* The [slack #pycket](https://racket.slack.com/messages/pycket) and [irc #pycket](irc://freenode/pycket) are the best places to get help.
 
 #### If you want to contribute, then let's go to the [[Pycket-Dev Page]]
