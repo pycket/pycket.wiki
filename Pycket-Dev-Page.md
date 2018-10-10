@@ -27,6 +27,10 @@ Get the trace log from the jit:
 
     PYPYLOG=jit-log-opt,jit-backend:logfile ./pycket-c a.rkt
 
+Get summary statistics:
+
+    PYPYLOG=jit-summary:- pycket-c main.rkt
+
 # [Playing with Racket data internally](#racket-data)
 
 ## Structs
