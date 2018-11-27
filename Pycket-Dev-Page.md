@@ -62,4 +62,9 @@ Internally get a value from a parameter :
 
 # [Random notes](#random-notes)
 
-    .interpret should only be called from interpret_one
+Deleting the compiled zo file directories with find:
+
+    find -type d -name "pycket" -exec rm -rf {} +
+
+
+.interpret should only be called from interpret_one
