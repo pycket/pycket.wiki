@@ -5,6 +5,12 @@
 
 #### If you want to contribute, then let's go to the [[Pycket-Dev Page]]
 
+### Some Useful Readings
+
+* [Tracing the Meta-Level: PyPy’s Tracing JIT Compiler](https://bitbucket.org/pypy/extradoc/raw/87555f3a7bb9efd1611a166d9052ab47a2f94976/talk/icooolps2009/bolz-tracing-jit-final.pdf)
+
+* [Chapters 5 and 6 of Antonio Cuni’s PhD thesis](http://antocuni.eu/download/antocuni-phd-thesis.pdf)
+
 ### JIT-Parameters and defaults
 (Can be found in rpython/rlib/jit.py)
 
